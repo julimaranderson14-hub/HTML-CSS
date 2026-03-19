@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personalizando links</title>
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        a:link{
+            color: blue;
+            text-decoration: none;
+        }
+        
+        a:hover {
+            color: black;
+            text-decoration: underline;
+        }
+
+        a:active {
+            color: darkblue;
+            }
+
+        a::after {
+            content: "☾";
+            font-size: 0.8em;
+            color: gray;
+        }
+
+        a::before {
+            content: "☼";
+        }
+   
+    </style>
+</head>
+<body>
+    <h1>Personalizando links</h1>
+    <ul>
+        <li><a href="https://www.youtube.com/@Fraguas84">Canal do youtube</a></li>
+        <li><a href="https://github.com/gustavo">Repositorio github</a></li>
+        <li><a href="https://www.cursoemvideo.com">Site curso em video</a></li>
+    </ul>
+</body>
+</html>
